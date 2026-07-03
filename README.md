@@ -1,2 +1,2 @@
-# Junio-mi-primer-repositorio
+# Junio-mi-primer-README
 Mi primer repositorio en GitHub para el curso de freeCodeCamp
